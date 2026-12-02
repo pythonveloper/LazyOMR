@@ -128,3 +128,16 @@ This program is free software: you can redistribute it and/or modify it under th
 LazyOMR is provided "as is" without any warranties. The author is not responsible for any issues, damages, or losses that may arise from using this software. Use it at your own risk.
 Please ensure that you comply with any applicable laws and regulations when using LazyOMR, especially in educational or professional settings.
 It is the user's responsibility to ensure that the results obtained from LazyOMR are accurate and reliable for their intended purpose.
+
+
+## Original Project and Modifications
+
+This project is based on [LazyOMR](https://github.com/Dilshan-H/LazyOMR), originally created by **Dilshan-H** and distributed under the MIT License.
+
+### Modifications by Edgar Díaz
+
+- Added support for A4, Letter, and Legal paper sizes.
+- Integrated a local copy of OpenCV.js for offline operation.
+- Updated the service worker to cache application resources for offline use.
+
+The original MIT License and copyright notice are retained. These modifications are distributed under the same MIT License.
