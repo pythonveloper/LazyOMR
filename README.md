@@ -2,9 +2,9 @@
 
 **Open-source, offline-first OMR bubble sheet generator and scanner.**
 
-[![Launch App](https://shields.io)](https://github.io)
-[![GitHub Repo](https://shields.io)](https://github.com)
-[![License: MIT](https://shields.io)](LICENSE)
+* **Live App (GitHub Pages):** [Open LazyOMR App](PEGA_AQUI_TU_URL_DE_PAGES)
+* **Source Code:** [pythonveloper/LazyOMR](PEGA_AQUI_LA_URL_DE_TU_REPO)
+* **License:** [MIT License](LICENSE)
 
 LazyOMR is a lightweight Progressive Web App (PWA) that lets teachers and educators create printable MCQ answer sheets, scan them with a smartphone camera, and score them entirely offline—with no backend, no ads, and complete data privacy.
 
@@ -34,7 +34,7 @@ This fork enhances the original LazyOMR with practical features tailored for reg
 
 ## How to Use
 
-1. **Open the App:** Visit **[pythonveloper.github.io/LazyOMR](https://github.io)** on your smartphone or desktop browser.
+1. **Open the App:** Visit **[Open LazyOMR App](PEGA_AQUI_TU_URL_DE_PAGES)** on your smartphone or desktop browser.
 2. **Install as PWA (Recommended):** Open your browser menu (`⋮`) and tap **Install App** or **Add to Home Screen** for full-screen offline access.
 3. **Configure Institute:** Go to **Settings** to set your school or institution name and adjust bubble darkness thresholds if needed.
 4. **Create & Print Exam:**
@@ -58,7 +58,7 @@ This fork enhances the original LazyOMR with practical features tailored for reg
 
 ## Credits & License
 
-This project is a modified version of **[LazyOMR](https://github.com)**, originally created by **Dilshan-H**.
+This project is a modified version of **LazyOMR**, originally created by **Dilshan-H** (`Dilshan-H/LazyOMR`).
 
 * **Modifications by Edgar Díaz (`pythonveloper`):** Added Letter/Legal paper size selector, local `OpenCV.js` bundling, and updated PWA offline caching.
 * **License:** Distributed under the **MIT License**. See the [`LICENSE`](LICENSE) file for full details.
