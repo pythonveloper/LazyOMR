@@ -66,7 +66,7 @@ This fork enhances the original LazyOMR with practical features tailored for reg
 
 ## Credits & License
 
-This project is a modified version of **[LazyOMR](https://github.com)**, originally created by **Dilshan-H**.
+This project is a modified version of **[LazyOMR]([https://github.com](https://github.com/Dilshan-H/LazyOMR)**, originally created by **Dilshan-H**.
 
 * **Modifications by Edgar Díaz (`pythonveloper`):** Added Letter/Legal paper size selector, local `OpenCV.js` bundling, and updated PWA offline caching.
 * **License:** Distributed under the **MIT License**. See the [`LICENSE`](LICENSE) file for full details.
